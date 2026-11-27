@@ -1,5 +1,4 @@
 - Programming Languages
-  collapsed:: true
 	- [[java]]
 		- [[Adv-java]]
 	- [[DevOps]]
@@ -8,10 +7,12 @@
 	- [[JavaScript]]
 - [[Trouble Shooting]]
 - Questions
+  collapsed:: true
 	- [[Questions By sahu sir]]
 	- [[Saawan sir]]
 	- [[Kanak]]
 - [[Flow]]
+  collapsed:: true
 	- [[Flow Practice]]
 	- [[definition practice]]
 - Playground

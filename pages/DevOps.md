@@ -2,7 +2,6 @@
 	- ## Development and Operations (DevOps)
 		- Daily updates of projects to client ==15:04==
 		- To run a project with configs on one machine it must be done on another machine too.
-		  collapsed:: true
 			- make project live, so that accessed by client if it is made on local machine
 				- **Problem**
 					- if client need some changes:
@@ -23,7 +22,6 @@
 									-
 		- Live Environment or Live Server -> AWS (Amazon web services), Azure
 		- ### Git #git
-		  collapsed:: true
 			- local on machine
 			- `ReadMe.md` connects local repo a.k.a. to github
 			- ```
@@ -36,7 +34,6 @@
 			  ```
 			-
 			- ### Github
-			  collapsed:: true
 				- global or cloud repository
 				- #### Uses
 					- multi users can access at same time.
@@ -47,7 +44,6 @@
 				- check-out
 		- ### Pipeline
 		  id:: 6a4e16b1-a383-4bda-bbb6-8a6a5abeb541
-		  collapsed:: true
 			- A sequence of automated tasks that code goes through after you make changes.
 				- #### CI
 					- Continuous Integration
@@ -60,7 +56,6 @@
 						- GitHub Actions
 		- ### Docker #docker
 		  id:: 6a4e196b-bd06-4f87-9619-895395dffc95
-		  collapsed:: true
 			- virtual container
 			- lessen installation of software's like java, python and configuration
 			- wraps or encapsulate all applications and requirements into one container.
@@ -69,11 +64,9 @@
 					- images are true copy of project
 					  id:: 6a4e19f9-c8b5-48fb-b3ff-e5a9595d2a5e
 				- #### Encapsulation
-				  collapsed:: true
 					- Gathering all related things to single entity
 				- docker on one machine and docker on another machine to run that image
 			- #### Types
-			  collapsed:: true
 				- ##### Docker Desktop
 					- local machine
 					- used for testing container if they are running or not
@@ -82,9 +75,7 @@
 					- Global
 					- get tested image and run
 		- ### AWS
-		  collapsed:: true
 			- Live server
-			  collapsed:: true
 				- #### Networking
 					- ##### server ==35:39==
 						- provides service
@@ -98,7 +89,6 @@
 					- ##### Network
 						- is medium of communication.( wired / wireless)
 			- `URL`
-			  collapsed:: true
 				- Uniform Resource Locator -> locates resources
 				- It consists of:
 					- `http`
@@ -148,3 +138,30 @@
 					  ```
 			-
 	-
+- [[Mon, 13-07-2026]]
+	- ## Jenkins
+		- pipeline starts in jenkins
+		- pull code from git and send it to docker
+		- docker creates image of project and send it to dockerhub
+		- ## DockerHub
+			- `docker login`
+			  collapsed:: true
+				- ```bash
+				  Authenticating with existing credentials... [Username: askew8151]
+				  
+				  i Info → To login with a different account, run 'docker logout' followed by 'docker login'
+				  
+				  
+				  Login Succeeded
+				  ```
+			- `docker images`
+			  collapsed:: true
+				- ```bash
+				  IMAGE                         ID             DISK USAGE   CONTENT SIZE   EXTRA
+				  mysql:8.0                     7dcddc01f13b        1.1GB          249MB    U
+				  orsproject-04-webapp:latest   7a31f481dd8d        675MB          191MB    U
+				  
+				  ```
+			- ### Transfer images to docker hub
+				- to transfer image we need tagging
+				- ==22:25==

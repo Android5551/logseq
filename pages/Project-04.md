@@ -52,7 +52,6 @@
 										- port no. of localhost and docker container can be same but not ip address
 								- We need to do all this before creating WAR file as WAR Files are static and cant be changed
 - [[Fri, 17.07.2026]]
-  collapsed:: true
 	- java project sends request to db; url is in `system.properties`
 		- its in /ORSProject04/src/main/resources/com/sunilos/p4/bundle/system.properties
 		- replace
@@ -169,7 +168,6 @@
 							- Login using username password
 				-
 - [[Sat, 18.07.2026]]
-  collapsed:: true
 	- ## Commands to run webapp on AWS
 		- ### Create Docker Image on Docker Desktop
 		- ### Open Chrome Browser & log in to Docker Hub.
@@ -185,24 +183,20 @@
 			  docker tag mysql:8.0 abhaymalve09/mysql:8.0
 			  ```
 		- ### Push the Docker images to Docker Hub
-		  collapsed:: true
 			- ```bash
 			  push image => docker push abhaymalve09/orsproject04-webapp:latest
 			  
 			  push image => docker push abhaymalve09/mysql:8.0
 			  ```
 		- ### Connect to AWS EC2 Instance via SSH
-		  collapsed:: true
 			- ```bash
 			  ssh -i "C:\Users\Dell\Downloads\firstKeyPair.pem" ubuntu@13.50.111.244
 			  ```
 		- ### Install Docker on AWS EC2 Instance
-		  collapsed:: true
 			- ```bash
 			  ubuntu@ip-172-31-4-220:~$ nano filename.sh # esse likhenge fir ek khali blank page ayga fir usme "ctl+v" kr denge
 			  ```
 			- `Code:`
-			  collapsed:: true
 				- ```bash
 				  ###!/bin/bash
 				  
@@ -260,24 +254,20 @@
 				  ```
 				- `bash filename.sh #to run bash file`
 		- ### Log in to Docker on the EC2 Instance
-		  collapsed:: true
 			- ```bash
 			  docker login
 			  ```
 		- ### Pull the Docker images from Docker Hub
-		  collapsed:: true
 			- ```bash
 			  docker pull abhaymalve09/orsproject04-webapp:latest
 			  
 			  docker pull abhaymalve09/mysql:8.0
 			  ```
 		- ### Create a Network on AWS
-		  collapsed:: true
 			- ```bash
 			  docker network create my-network
 			  ```
 		- ### Run Web Application Container
-		  collapsed:: true
 			- ```bash
 			  docker run -d --name ors --network my-network -p 8080:8080 -e DB_URL="jdbc:mysql://db:3306/p-04" -e DB_USERNAME="root" -e DB_PASSWORD="root" abhaymalve09/orsproject04-webapp:latest
 			  
@@ -288,16 +278,13 @@
 			  docker run -d --name ors --network my-network -p 8080:8080 -e DB_URL="jdbc:mysql://db:3306/p04" -e DB_USERNAME="root" -e DB_PASSWORD="root" askew8151/orsproject04-webapp:latest
 			  ```
 		- ### View Docker Containers
-		  collapsed:: true
 			- ```bash
 			  docker ps
 			  ```
 		- ### To test the webapp
-		  collapsed:: true
 			- `http://13.50.111.244:8080/ORSProject04/LoginCtl`
 			- #### Troubleshooting
 			  id:: 6a742931-8eee-4bc4-a74b-5f3cb16fb92c
-			  collapsed:: true
 				- Expose the port of sql container
 					- Edit inbound rules par click karo.
 					- Add Rule.
